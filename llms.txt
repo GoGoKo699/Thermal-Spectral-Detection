@@ -1,0 +1,21 @@
+# Quantum detection of an unknown spectral line
+
+Can a joint receiver search an off-grid spectrum without dividing the pulse among many incompatible filters?
+
+Detecting a displaced standing wave at an unknown continuous frequency in n thermal modes of fixed mean b has a Gaussian transition at energy ln n divided by ln(1+1/b), while adaptive Gaussian receivers transition at (b+1/2) ln n.
+
+Fixed b>0, signal energy at the receiver, sampled real cosine modes in an interior frequency band, known quadrature, no implementation-efficiency claim.
+
+## Reader routes
+
+- [Overview](README.md) gives the physical question and consequence.
+- [Science guide](science/README.md) orders the definitions, statements and proofs.
+- [Learning map](learning/README.md) connects the source to 30 milestones.
+- [Primary comparisons](references/README.md) separates prior results and contributions.
+- [Finite check](verification/README.md) specifies reproducible tests and limits.
+
+## Scientific questions in order
+
+1. [The continuous search and the two detection curves](science/model.md)
+2. [Combining incompatible photon tests](science/joint.md)
+3. [Why homodyne attains the Gaussian limit](science/gaussian.md)
